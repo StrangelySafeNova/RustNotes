@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "faedd796ef76b2c0",
+    "type": "split",
+    "children": [
+      {
+        "id": "376067f90dbe1283",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2946dc785c7c146e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rust/15. Advanced features/Advanced traits.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Advanced traits"
+            }
+          },
+          {
+            "id": "3f3e49adfcad6f61",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Rust/15. Advanced features/Advanced functions and closures.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Advanced functions and closures"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f545359095550105",
+    "type": "split",
+    "children": [
+      {
+        "id": "e8ad5f33803067dc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "650b7d354c7a2ff8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "23443689ef82c11b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1ac47945fe4e72ca",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1a641452d28b58f1",
+    "type": "split",
+    "children": [
+      {
+        "id": "6e4922640da33b3b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9ba4c8c7fcf2156d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Rust/15. Advanced features/Macros.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Macros"
+            }
+          },
+          {
+            "id": "43f2a9b825e77a76",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Rust/15. Advanced features/Advanced traits.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Advanced traits"
+            }
+          },
+          {
+            "id": "944a98cfd8c18c02",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cf9713682e8e5d5c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "graph:Open graph view": false
+    }
+  },
+  "active": "650b7d354c7a2ff8",
+  "lastOpenFiles": [
+    "README.md",
+    "Rust/15. Advanced features/Advanced functions and closures.md",
+    "Rust/15. Advanced features/15. Advanced features.md",
+    "Rust/14. Patterns and Matching/14. Patterns and Matching.md",
+    "Rust/15. Advanced features/Advanced traits.md",
+    "Rust/15. Advanced features/Advanced types.md",
+    "Rust/5. Common collections/Vec<T>.md",
+    "Rust/1. Ownership/1. Ownership.md",
+    "Rust/0. Common Programming Concepts/Functions/Functions.md",
+    "Rust/0. Common Programming Concepts/Variables/Variables.md",
+    "Rust/-1. Data Types/-1. Data Types.md",
+    "Rust/-1. Data Types/Array.md",
+    "Rust/3. Enums & pattern matching/3. Enums & pattern matching.md",
+    "Rust/7. Generic Types, Traits, and Lifetimes/Generic Data Types.md",
+    "Rust/2. Structs and structure related data/Printing Struct.md",
+    "Rust/2. Structs and structure related data/Methods.md",
+    "Rust/2. Structs and structure related data/2. Structs and structure related data.md",
+    "Rust/7. Generic Types, Traits, and Lifetimes/Lifetimes.md",
+    "Rust/4. Packages, crates and modules/Modules control scope and privacy.md",
+    "Rust/4. Packages, crates and modules/4. Packages, crates and modules.md",
+    "Rust/9. Iterators and closures/Closures.md",
+    "Rust/15. Advanced features/Macros.md",
+    "Rust/15. Advanced features/Unsafe rust.md",
+    "Rust/7. Generic Types, Traits, and Lifetimes/Traits.md",
+    "Rust/9. Iterators and closures/Iterators.md",
+    "Rust/13. OOP/Trait objects for different types.md",
+    "Rust/15. Advanced features",
+    "Rust/14. Patterns and Matching",
+    "Rust/13. OOP",
+    "Rust/12. Concurrency",
+    "Rust/1. Ownership",
+    "Rust",
+    "ecole",
+    "Rust/11. Smart Pointers",
+    "Rust/10. More cargo",
+    "Rust/10. more cargo",
+    "Untitled.canvas",
+    "Rust/Assets/Pasted image 20241109215730.png",
+    "Rust/Assets/not_desired_behavior.svg",
+    "Rust/Assets/panics.svg",
+    "Rust/Assets/does_not_compile.svg",
+    "Rust/Assets/Pasted image 20241109210310.png",
+    "Rust/Assets/Pasted image 20241109145037.png",
+    "Pasted image 20241109145146.png",
+    "Rust/Assets/Pasted image 20241109145521.png",
+    "Pasted image 20241109145508.png",
+    "Rust/Assets/Pasted image 20241109145214.png",
+    "Rust/Variables/Variables.canvas"
+  ]
+}

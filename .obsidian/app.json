@@ -1,0 +1,8 @@
+{
+  "promptDelete": false,
+  "alwaysUpdateLinks": true,
+  "vimMode": true,
+  "showLineNumber": true,
+  "attachmentFolderPath": "Assets",
+  "newFileLocation": "current"
+}
